@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Accredian Enterprise Clone
 
-## Getting Started
+A premium, single-page replica of the `enterprise.accredian.com` experience built with `Next.js` App Router, `JavaScript`, and `Tailwind CSS`. It features a fully responsive design, interactive components, and smooth navigation.
 
-First, run the development server:
+## Setup Instructions
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open `http://localhost:3000` in the browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+4. Build for production:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Key Features Implemented
 
-To learn more about Next.js, take a look at the following resources:
+- **Interactive FAQ System**: Stateful category-based FAQ section with smooth accordion transitions.
+- **Testimonial Carousel**: Responsive horizontal swipe/snap carousel for partner success stories.
+- **CAT Framework**: Full integration of the responsive CAT framework visual system.
+- **Lead Capture System**: Robust modal-based lead generation form with custom event triggering and API integration.
+- **Modern UI/UX**: High-fidelity implementation of the Accredian enterprise design language, including timelines, grids, and premium hover states.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Approach Taken
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Modular Architecture**: Built with reusable React components for the header, footer, sections, and modals to ensure high maintainability.
+- **Single-Page Experience**: Implemented seamless navigation using anchor links and Next.js client-side routing.
+- **Data-Driven Design**: Centralized all content (stats, testimonials, FAQs, program lists) in `lib/site-data.js` for easy updates.
+- **Responsive Styling**: Used a utility-first approach with `Tailwind CSS` to ensure a pixel-perfect experience across mobile, tablet, and desktop viewports.
 
-## Deploy on Vercel
+## AI Usage
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+In building this clone, AI was used strategically to:
+- **Styling & Layout**: Assist in generating complex Tailwind CSS layouts and ensuring consistent spacing and visual hierarchy across all sections.
+- **Content Drafting**: Help in refining the textual content for testimonials, FAQ questions, and course descriptions to match the enterprise tone.
+- **Logic & Error Handling**: Speed up the implementation of interactive state logic for the FAQ section and troubleshoot environment-specific Next.js runtime errors.
+- **Optimization**: Assist in refactoring standard anchor tags to Next.js components and implementing the custom event system for modal triggers.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment on Vercel
+
+1. Push the project to GitHub.
+2. Import the repository into Vercel.
+3. Use the default Next.js build settings.
+4. Deploy and share the live URL.
